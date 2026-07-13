@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int birthYear, age;
+
+    cout << "Enter your birth year: ";
+    cin >> birthYear;
+
+    age = 2026 - birthYear;
+
+    cout << "Your age is: " << age << " years";
+
+    return 0;
+}
